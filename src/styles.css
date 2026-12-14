@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7fb; color: #18243a; }
+.container { max-width: 860px; padding: 32px 20px; margin: auto; }
+.heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+h1 { margin: 0; font-size: 32px; }
+button { cursor: pointer; border: 1px solid #aeb9ca; border-radius: 8px; padding: 10px 15px; background: white; font: inherit; }
+button:hover:not(:disabled) { background: #ecf1f8; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 28px; }
+.note { background: #fff; padding: 18px; border: 1px solid #d5dbe5; border-radius: 12px; min-height: 100px; position: relative; overflow-wrap: anywhere; }
+.note p { white-space: pre-wrap; padding-right: 20px; margin: 0; }
+.delete { position: absolute; right: 6px; top: 6px; border: 0; background: none; font-size: 24px; padding: 2px 9px; }
+.new-note { display: grid; gap: 12px; max-width: 550px; }
+.new-note label { font-weight: 600; }
+.new-note textarea { font: inherit; padding: 12px; border: 1px solid #b9c3d1; border-radius: 8px; resize: vertical; }
+.new-note button { justify-self: start; background: #266bd0; color: white; border-color: #266bd0; }
+.error { color: #a51f30; background: #ffeef0; padding: 12px; border-radius: 8px; }
